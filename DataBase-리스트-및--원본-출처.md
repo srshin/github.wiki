@@ -1,0 +1,39 @@
+# <DB Table List>
+1. AddressTable
+2. AddressTable2
+3. AdminTable
+4. OnionPriceTable
+5. OnionTable
+6. RegionTable
+7. UserTable
+8. WeatherTable
+9. WeatherTable2
+10. WeatherTable3
+
+# <DB 데이터 원본 출처>
+1. 기상 관련 DB
+테이블명 : WeatherTable , WeatherTable2 , WeatherTable3 
+CSV 파일명 : 종관기상정리.csv
+원본 출처 : [기상자료개방포털](https://data.kma.go.kr/cmmn/main.do)
+
+테이블명 : WeatherBranch
+CSV 파일명 : 종관기상지점.csv
+원본 출처 : 
+
+테이블명 : AddressTable, AddressTable2
+CSV 파일명 : 행정구역코드.csv
+원본 출처 : 
+
+2. 양파 관련 DB
+
+테이블명 : OnionTable
+CSV 파일명 : onionTalbe_rowdata(2000~2017).csv
+원본 출처 : [국가통계포털](http://kosis.kr/index/index.do;jsessionid=11JHA97MjC26dfGOolmndJIQv6vR31TPMl8E6gwaNwfs36yvUruT75xYeonrd8HF.STAT_WAS1_servlet_engine1)
+
+테이블명 : RegionTable
+CSV 파일명 : -
+원본 출처 : -
+
+테이블명 : OnionPriceTable
+CSV 파일명 : 가격정보.csv
+원본 출처 :
