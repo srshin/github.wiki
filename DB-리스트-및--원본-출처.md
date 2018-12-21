@@ -45,7 +45,7 @@
 1-2
 * 테이블명 : RegionTable
 * SQL
-`  create table RegionTable(id number(38), region varchar2(30));`
+`  create table RegionTable(id number(38), region varchar2(30));
 1-3. 
 * 테이블명 : OnionPriceTable
 * SQL 
