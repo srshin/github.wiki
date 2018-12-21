@@ -87,10 +87,12 @@ email varchar2(60) not null);`
 
 1-2
 * 테이블명 : adminTable
-* SQL 
+* SQL (1)
 ` create table adminTable(
 id varchar2(20) primary key,
 password varchar2(50) not null,
 email varchar2(60) not null);` 
+* SQL (2)
+` insert into adminTable values('admin', '1234', 'admin@encore.com');`
 * CSV 파일명 : none
 * 원본 출처 : 가상데이타
