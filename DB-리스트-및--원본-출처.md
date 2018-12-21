@@ -74,6 +74,23 @@
 * CSV 파일명 : 가격정보.csv
 * 원본 출처 : [농산물유통정보](https://www.kamis.or.kr/customer/price/wholesale/period.do)
 
-## 유저 DB
+## 유저, 어드민 DB
+1-1 
+* 테이블명 : userTable 
+* SQL 
+` create table userTable(
+id varchar2(20) primary key,
+password varchar2(50) not null,
+email varchar2(60) not null);` 
+* CSV 파일명 : none
+* 원본 출처 : 가상데이타
 
-## 어드민 DB
+1-2
+* 테이블명 : adminTable
+* SQL 
+` create table adminTable(
+id varchar2(20) primary key,
+password varchar2(50) not null,
+email varchar2(60) not null);` 
+* CSV 파일명 : none
+* 원본 출처 : 가상데이타
