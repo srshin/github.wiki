@@ -17,11 +17,6 @@
 
 1-1 
 * 테이블명 : WeatherTable , WeatherTable2 , WeatherTable3 
-* CSV 파일명 : 종관기상정리.csv
-* 원본 출처 : [기상자료개방포털](https://data.kma.go.kr/cmmn/main.do)
-
-1-2
-* 테이블명 : WeatherBranch
 * SQL `create table WeatherTable (`
 `stnId number(10),`
 `taDate varchar2(30),`
@@ -30,6 +25,18 @@
 `taMin number(20,3),`
 `rnDay number(20,3),`
 `sunLight number(20,3)`
+`);`
+* CSV 파일명 : 종관기상정리.csv
+* 원본 출처 : [기상자료개방포털](https://data.kma.go.kr/cmmn/main.do)
+
+1-2
+* 테이블명 : WeatherBranch
+* SQL `create table WeatherBranch (`
+`stnId number(10),`
+`stnName varchar2(20),`
+`stnBranch varchar2(50),`
+`latitude number(20,5),`
+`longitude number(20,5)`
 `);`
 * CSV 파일명 : 종관기상지점.csv
 * 원본 출처 : 
