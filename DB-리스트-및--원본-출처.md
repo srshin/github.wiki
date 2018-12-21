@@ -1,4 +1,4 @@
-
+``
 # DB Table List 
 1. AddressTable
 2. AddressTable2 
@@ -38,23 +38,23 @@
 1-1
 * 테이블명 : OnionTable
 * SQL 
-     create table onionTable (
-     year varchar2(30),
-     region varchar2(30),
-     area number(38),
-     unitOutput number(38),
-     output number(38) 
-     );
+    ` create table onionTable (`
+     `year varchar2(30),`
+     `region varchar2(30),`
+     `area number(38),`
+     `unitOutput number(38),`
+     `output number(38) `
+     `);`
 * CSV 파일명 : onionTalbe_rowdata(2000~2017).csv
 * 원본 출처 : [국가통계포털](http://kosis.kr/index/index.do;jsessionid=11JHA97MjC26dfGOolmndJIQv6vR31TPMl8E6gwaNwfs36yvUruT75xYeonrd8HF.STAT_WAS1_servlet_engine1)
 
 1-2
 * 테이블명 : RegionTable
 * SQL
-     create table RegionTable(
-     id number(38),
-     region varchar2(30)
-     );
+`     create table RegionTable(`
+     `id number(38),`
+     `region varchar2(30)`
+     `);`
 1-3. 
 * 테이블명 : OnionPriceTable
 * SQL 
