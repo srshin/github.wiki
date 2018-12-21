@@ -22,26 +22,42 @@
 
 1-2
 * 테이블명 : WeatherBranch
+* SQL 
+
 * CSV 파일명 : 종관기상지점.csv
 * 원본 출처 : 
 
 1-3
 * 테이블명 : AddressTable, AddressTable2
+* SQL 
+ 
 * CSV 파일명 : 행정구역코드.csv
 * 원본 출처 : 
 
 ## 양파 관련 DB
 1-1
 * 테이블명 : OnionTable
+* SQL 
+     create table onionTable (
+     year varchar2(30),
+     region varchar2(30),
+     area number(38),
+     unitOutput number(38),
+     output number(38) 
+     );
 * CSV 파일명 : onionTalbe_rowdata(2000~2017).csv
 * 원본 출처 : [국가통계포털](http://kosis.kr/index/index.do;jsessionid=11JHA97MjC26dfGOolmndJIQv6vR31TPMl8E6gwaNwfs36yvUruT75xYeonrd8HF.STAT_WAS1_servlet_engine1)
 
 1-2
 * 테이블명 : RegionTable
-* CSV 파일명 : -
-* 원본 출처 : -
-
+* SQL
+     create table RegionTable(
+     id number(38),
+     region varchar2(30)
+     );
 1-3. 
 * 테이블명 : OnionPriceTable
+* SQL 
+ 
 * CSV 파일명 : 가격정보.csv
 * 원본 출처 : [농산물유통정보](https://www.kamis.or.kr/customer/price/wholesale/period.do)
