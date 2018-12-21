@@ -22,15 +22,28 @@
 
 1-2
 * 테이블명 : WeatherBranch
-* SQL 
-
+* SQL `create table WeatherTable (`
+`stnId number(10),`
+`taDate varchar2(30),`
+`average number(20,3),`
+`taMax number(20,3),`
+`taMin number(20,3),`
+`rnDay number(20,3),`
+`sunLight number(20,3)`
+`);`
 * CSV 파일명 : 종관기상지점.csv
 * 원본 출처 : 
 
 1-3
 * 테이블명 : AddressTable, AddressTable2
-* SQL 
- 
+* SQL `create table AddressTable(`
+`depthOneId varchar2(50),`
+`deptOneName varchar2(50),`
+`depthTwoId  varchar2(50),`
+`deptTwoName varchar2(50),`
+`depthThreeId  varchar2(50),`
+`deptThreeName varchar2(50)`
+`);`
 * CSV 파일명 : 행정구역코드.csv
 * 원본 출처 : 
 
