@@ -63,6 +63,20 @@ order by onename, tadate;
 `depthThreeId  varchar2(50),`
 `deptThreeName varchar2(50)`
 `);`
+* 
+create table addresstable2
+as
+select distinct depthoneid, deptonename, depthtwoid, depttwoname
+from addresstable 
+where depttwoname is not null
+order by depthoneid;
+
+
+ALTER TABLE addresstable2 RENAME COLUMN depthoneid TO oneid;
+ALTER TABLE addresstable2 RENAME COLUMN deptonename TO onename;
+ALTER TABLE addresstable2 RENAME COLUMN depthtwoid TO twoid;
+ALTER TABLE addresstable2 RENAME COLUMN depttwoname TO twoname;
+
 * CSV 파일명 : 행정구역코드.csv
 * 원본 출처 : 
 
