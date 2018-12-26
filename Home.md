@@ -2,4 +2,4 @@
 
 개발기간: 2주 2018.12.10 ~ 12.21
 
-[ppt발표자료](https://docs.google.com/presentation/d/1AbFfT0vDUhb9wuLx2m6naSzy-nkNNa9OjQ9hwlWbSeI/edit#slide=id.gcb9a0b074_1_0)
+[ppt발표자료:google doc ](https://docs.google.com/presentation/d/1AbFfT0vDUhb9wuLx2m6naSzy-nkNNa9OjQ9hwlWbSeI/edit#slide=id.gcb9a0b074_1_0)
