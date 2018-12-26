@@ -63,8 +63,7 @@ order by onename, tadate;
 `depthThreeId  varchar2(50),`
 `deptThreeName varchar2(50)`
 `);`
-* 
-create table addresstable2
+* create table addresstable2
 as
 select distinct depthoneid, deptonename, depthtwoid, depttwoname
 from addresstable 
