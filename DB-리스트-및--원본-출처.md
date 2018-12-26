@@ -26,6 +26,18 @@
 `rnDay number(20,3),`
 `sunLight number(20,3)`
 `);`
+* create table weathertable2
+as 
+select a.ONENAME, stnname, tadate, average, tamax, tamin, rnday, sunlight
+from weathertable w, weatherbranch b, ADDRESSTABLE2 a
+where w.stnid = b.stnid and a.TWONAME like  b.STNNAME||'%' ;
+
+* create table weathertable3 
+as
+select onename, tadate, round(avg(average), 2) average,  round(avg(tamax), 2) tamax , round(avg(tamin), 2) tamin , round(avg(rnday), 2) rnday , round(avg(sunlight),2) sunlight 
+from weathertable2 w
+group by onename, tadate
+order by onename, tadate;
 * CSV 파일명 : 종관기상정리.csv
 * 원본 출처 : [기상자료개방포털](https://data.kma.go.kr/cmmn/main.do)
 
