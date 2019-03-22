@@ -17,3 +17,12 @@ https://github.com/golbin/TensorFlow-Tutorials
 https://goo.gl/TJeiTi     
 https://github.com/corazzon/OpenDataWrangling
 
+### 주제 
+* 챗봇 검색도우미 , 
+* 책읽어주기, 
+* 기업분석
+* 챗봇으로 코멘트, 
+*  작곡
+
+
+
