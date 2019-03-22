@@ -17,12 +17,12 @@ https://github.com/golbin/TensorFlow-Tutorials
 https://goo.gl/TJeiTi     
 https://github.com/corazzon/OpenDataWrangling
 
-### 주제 
+### 주제후보 
 * 챗봇 검색도우미 , 
-* 책읽어주기, 
+* **책읽어주기**, 
 * 기업분석
 * 챗봇으로 코멘트, 
-*  작곡
-
+* 작곡
+디자이너잡 / 링크드인 / 미디어잡 / 벼룩시장 / 알바천국 / 인크루트  / 잡코리아 / 잡포스팅 / 잡플래닛  / 커리어 /피플앤잡
 
 
