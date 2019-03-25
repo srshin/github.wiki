@@ -61,7 +61,9 @@ mpl.rcParams['axes.unicode_minus'] = False
 plt.rc('font', family='NanumGothic Eco')
 ```
 ### jupyter notebook을 markdown으로 변환
-`!jupyter nbconvert --to markdown 'gdrive/My Drive/Colab Notebooks/crawling_ex_gas_station.ipynb'`
+```
+!jupyter nbconvert --to markdown 'gdrive/My Drive/Colab Notebooks/crawling_ex_gas_station.ipynb'
+```
 ### version확인
 ```
 import tensorflow as tf
