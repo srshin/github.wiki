@@ -29,3 +29,5 @@ https://github.com/corazzon/OpenDataWrangling
 [anaconda설치](https://drive.google.com/open?id=1yfJvksyF9W69va6AadRKPSWG-jcwZCTr)  
 [jupyter multi client](https://drive.google.com/open?id=1wL5CLLer8IV1bjjGPQwUqIIIaU1818j0)
 
+### Project Test code 실행
+[Google API 실행](https://drive.google.com/open?id=1GUluk7qEeDN5y3cYXb_OFs8r8ao035-3)
