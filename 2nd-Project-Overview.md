@@ -25,4 +25,7 @@ https://github.com/corazzon/OpenDataWrangling
 * 작곡
 디자이너잡 / 링크드인 / 미디어잡 / 벼룩시장 / 알바천국 / 인크루트  / 잡코리아 / 잡포스팅 / 잡플래닛  / 커리어 /피플앤잡
 
+### Server Installation
+[anaconda설치](https://drive.google.com/open?id=1yfJvksyF9W69va6AadRKPSWG-jcwZCTr)
+[jupyter multi client](https://drive.google.com/open?id=1wL5CLLer8IV1bjjGPQwUqIIIaU1818j0)
 
