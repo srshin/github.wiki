@@ -41,7 +41,27 @@ drive.mount('/content/gdrive')
 !ls
 gdrive	sample_data
 ```
+* gdrive에서 파일을 읽는다. 
+```
+petitions = pd.read_csv('gdrive/My Drive/Colab Notebooks/petitionWrangling/data/petition.csv', 
+                        index_col=0,
+                        parse_dates=['start', 'end'])
+```
+### local에서 파일 읽어오기
+```
+# google colaboratory가 아닌 다른 python 프로그램이라면, 바로 read_csv
 
+from google.colab import files
+uploaded = files.upload() # 파일 업로드 기능 실행
+
+for fn in uploaded.keys(): # 업로드된 파일 정보 출력
+    print('User uploaded file "{name}" with length {length} bytes'.format(
+        name=fn, length=len(uploaded[fn])))
+```
+파일선택하는 메뉴에서 파일 선택
+```
+sal = pd.read_csv(io.StringIO(uploaded['petition.csv'].decode('utf-8')))
+```
 ### 한글 사용법
 ```
 !apt-get update -qq
